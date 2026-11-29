@@ -3,9 +3,6 @@ run-name: Hash Check (${{ github.ref_name }} @ ${{ github.sha }})
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "30 2 * * 6"
-      timezone: 'America/Chicago'
 
 permissions:
   contents: read

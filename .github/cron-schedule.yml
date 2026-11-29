@@ -1,0 +1,7 @@
+schedules:
+  excavator.yml:
+    - cron: "0 */3 * * *"
+      timezone: 'America/Chicago'
+  weekly-hash-check.yml:
+    - cron: "30 2 * * 6"
+      timezone: 'America/Chicago'
