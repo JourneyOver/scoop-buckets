@@ -1,12 +1,12 @@
 {
-    "version": "2.26.0.202611211622",
+    "version": "2.26.0.202611291905",
     "description": "Modern Plex client built with Flutter.",
     "homepage": "https://plezy.app",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
             "url": "https://github.com/JourneyOver/plezy/releases/download/nightly/plezy-windows-x64-portable.7z",
-            "hash": "a4d990b82557247fb3c5b4bdd5e55df724ecd3af9bce635218029b45e87df638"
+            "hash": "ae0e72f4aabf563cb8a7e3dd82c5bf2da51a551f99d48a2fad622d7a59d7cba7"
         }
     },
     "shortcuts": [
