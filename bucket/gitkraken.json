@@ -1,13 +1,13 @@
 {
-    "version": "12.7.0",
+    "version": "12.7.1",
     "description": "A Git client which helps you track and manage changes to your code.",
     "homepage": "https://www.gitkraken.com/",
     "license": {
         "identifier": "Freeware",
         "url": "https://www.gitkraken.com/eula"
     },
-    "url": "https://api.gitkraken.dev/releases/production/windows/x64/12.7.0/gitkraken-12.7.0-full.nupkg",
-    "hash": "6ce4d301e8d1908caa04d2a2ae8ced2669fad774092dc87580d5dde3db220682",
+    "url": "https://api.gitkraken.dev/releases/production/windows/x64/12.7.1/gitkraken-12.7.1-full.nupkg",
+    "hash": "40164e6ea1b7249ac34bfade8012e04490be1211f5f618124e556cddd0f5d5c6",
     "extract_dir": "lib\\net45",
     "bin": "gitkraken.exe",
     "shortcuts": [
