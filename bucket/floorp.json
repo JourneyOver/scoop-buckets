@@ -1,5 +1,5 @@
 {
-    "version": "12.21.3",
+    "version": "12.21.4",
     "description": "(libportable patched) A new privacy-preserving Firefox-based browser developed by a community of students in Japan.",
     "homepage": "https://floorp.app/en/",
     "license": {
@@ -7,8 +7,8 @@
         "url": "https://github.com/Floorp-Projects/Floorp/blob/ESR128/LICENSE"
     },
     "depends": "journey/libportable",
-    "url": "https://github.com/Floorp-Projects/Floorp/releases/download/v12.21.3/floorp-windows-x86_64.installer.exe#/dl.7z",
-    "hash": "08bf8af00c393fa21b0f6ea393ecc01bda364aeaca9efef1dc9b07577caa6f0f",
+    "url": "https://github.com/Floorp-Projects/Floorp/releases/download/v12.21.4/floorp-windows-x86_64.installer.exe#/dl.7z",
+    "hash": "3916228407026eae23afa9afc4637c5e38d025b6fac921f011634151df4e67af",
     "pre_install": [
         "if ($env:CI -eq \"true\") { return }",
         "Remove-Item \"$dir\\setup.exe\", \"$dir\\core\\updater.*\" -Force",
