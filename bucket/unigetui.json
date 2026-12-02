@@ -1,13 +1,13 @@
 {
-    "version": "2026.3.5-beta1",
+    "version": "2026.3.6",
     "description": "UniGetUI: The Graphical Interface for your package managers. Could be terribly described as a package manager manager to manage your package managers",
     "homepage": "https://www.marticliment.com/unigetui/",
     "license": {
         "identifier": "MIT",
         "url": "https://raw.githubusercontent.com/Devolutions/UniGetUI/main/LICENSE"
     },
-    "url": "https://github.com/Devolutions/UniGetUI/releases/download/v2026.3.5-beta1/UniGetUI.Installer.exe",
-    "hash": "b601e4118c4b7c55b407a8a89e0774a19848663ca9d9fe5b77500353ee4d26e7",
+    "url": "https://github.com/Devolutions/UniGetUI/releases/download/v2026.3.6/UniGetUI.Installer.exe",
+    "hash": "1fcc38daf36ea60f71cc7061f4d99f96ca0b35c1ddf2876605eb4b3c4ffccbe7",
     "pre_install": [
         "$filePath = Join-Path $dir 'ForceUniGetUIPortable'",
         "if (-not (Test-Path -Path $filePath -PathType Leaf)) {",
