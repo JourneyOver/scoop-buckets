@@ -1,5 +1,5 @@
 {
-    "version": "2.16.1",
+    "version": "2.17.0",
     "description": "The modern, open source Flyout app for Windows 11. Media Flyouts, Taskbar Widgets and more.",
     "homepage": "https://github.com/unchihugo/FluentFlyout",
     "license": {
@@ -7,8 +7,8 @@
         "url": "https://github.com/unchihugo/FluentFlyout/blob/master/LICENSE"
     },
     "notes": "Unofficial automated build from https://github.com/tailscalelogin69/FluentFlyout-AutoBuild (official binaries at files.fluentflyout.com block automated downloads).",
-    "url": "https://github.com/tailscalelogin69/FluentFlyout-AutoBuild/releases/download/v2.16.1-full/FluentFlyout-v2.16.1-Full-x64.zip",
-    "hash": "ee5d1eca58e5d90f3f37d4f371437d1f285fe35f6377bed823d248a65b620eff",
+    "url": "https://github.com/tailscalelogin69/FluentFlyout-AutoBuild/releases/download/v2.17.0-full/FluentFlyout-v2.17.0-Full-x64.zip",
+    "hash": "386ad2c7b4e0b81555cf65c0714023c1d149f729b2f2f299e48b3540b85facad",
     "shortcuts": [
         [
             "FluentFlyout.exe",
